@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nashville Live</title>
+    <link rel="stylesheet" href="css/base.css?v=13">
+    <link rel="stylesheet" href="css/layout.css?v=12">
+    <link rel="stylesheet" href="css/components.css?v=13">
+    <link rel="stylesheet" href="css/home.css?v=15">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <div class="masthead">
+          <h1 class="wordmark">NASHVILLE LIVE</h1>
+          <p class="dek">Today, from Music City.</p>
+          <p class="editor-note">A venue-verified guide to the rooms, stages, and one-night-only performances shaping Nashville now.</p>
+        </div>
+      </section>
+
+      <section class="featured-section">
+        <div class="section-heading">
+          <p class="eyebrow">Tonight</p>
+          <h2>Tonight's featured show</h2>
+        </div>
+        <article id="featuredCard" class="featured-card skeleton"></article>
+      </section>
+
+      <section class="calendar-section">
+        <div class="section-heading calendar-heading">
+          <p class="eyebrow">Calendar</p>
+          <h2>Plan the month</h2>
+        </div>
+        <article class="calendar-card">
+          <div class="calendar-toolbar">
+            <button id="prevMonth" class="calendar-nav" type="button" aria-label="Previous month">‹</button>
+            <h3 id="calendarTitle">Month Year</h3>
+            <button id="nextMonth" class="calendar-nav" type="button" aria-label="Next month">›</button>
+          </div>
+          <div class="calendar-weekdays" aria-hidden="true">
+            <span>Sun</span>
+            <span>Mon</span>
+            <span>Tue</span>
+            <span>Wed</span>
+            <span>Thu</span>
+            <span>Fri</span>
+            <span>Sat</span>
+          </div>
+          <div id="calendarGrid" class="calendar-grid"></div>
+          <button id="clearDateFilter" class="clear-date" type="button" hidden>Clear date filter</button>
+        </article>
+      </section>
+
+      <section class="controls-section">
+        <div class="segmented-control" role="tablist" aria-label="Event range">
+          <button class="segment active" data-range="today" type="button">Today</button>
+          <button class="segment" data-range="week" type="button">Week</button>
+          <button class="segment" data-range="month" type="button">Month</button>
+        </div>
+
+        <label class="search-field">
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="Artists, events, venues, genres">
+        </label>
+
+        <div class="filter-actions">
+          <button id="selectAllVenues" type="button">Select All</button>
+          <button id="clearAllVenues" type="button">Clear All</button>
+          <button id="sortAZ" type="button">Sort A-Z</button>
+          <button id="sortTrending" type="button">Sort Trending</button>
+        </div>
+        <div id="venueChips" class="chip-row" aria-label="Venue filters"></div>
+      </section>
+
+      <section class="events-section">
+        <div class="section-heading">
+          <p class="eyebrow">The Calendar</p>
+          <h2 id="eventsHeading">Today</h2>
+        </div>
+        <div id="eventGrid" class="event-grid"></div>
+      </section>
+    </main>
+
+    <script src="js/static-data.js?v=1"></script>
+    <script src="js/api.js?v=14"></script>
+    <script src="js/state.js?v=13"></script>
+    <script src="js/filters.js?v=13"></script>
+    <script src="js/search.js?v=13"></script>
+    <script src="js/app.js?v=14"></script>
+  </body>
+</html>

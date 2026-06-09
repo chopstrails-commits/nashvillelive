@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Official Sources | Nashville Live</title>
+    <link rel="stylesheet" href="css/base.css?v=13">
+    <link rel="stylesheet" href="css/layout.css?v=12">
+    <link rel="stylesheet" href="css/components.css?v=13">
+    <link rel="stylesheet" href="css/venue.css?v=9">
+  </head>
+  <body>
+    <main class="app-shell">
+      <nav class="top-nav">
+        <a class="mini-masthead" href="index.html" aria-label="Back to Nashville Live">NASHVILLE LIVE</a>
+      </nav>
+
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Trust</p>
+          <h1>Official Sources</h1>
+        </div>
+        <div class="stat-grid">
+          <article class="stat-card">
+            <strong id="reportCount">0</strong>
+            <span>Venue sources</span>
+          </article>
+          <article class="stat-card">
+            <strong id="verifiedCount">0</strong>
+            <span>Updated recently</span>
+          </article>
+          <article class="stat-card">
+            <strong id="eventCount">0</strong>
+            <span>Listings</span>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <p class="eyebrow">Venue verified</p>
+          <h2>Where our listings come from</h2>
+        </div>
+        <div id="reportsGrid" class="event-grid"></div>
+      </section>
+    </main>
+
+    <script src="js/static-data.js?v=1"></script>
+    <script src="js/api.js?v=14"></script>
+    <script src="js/source-reports.js?v=13"></script>
+  </body>
+</html>
